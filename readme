@@ -1,0 +1,139 @@
+ 
+# 🔄 Round Robin Scheduler - Simulateur GUI Python
+
+🚀 **Interface graphique complète** pour l'ordonnancement Round Robin
+| tkinter + ttk | Validation temps réel | Style moderne |
+
+## 🎯 FONCTIONNALITÉS
+
+| Paramètre | Validation | Description |
+|-----------|------------|-------------|
+| **Processus** | Entiers uniquement | Nombres P1, P2, P3... |
+| **Durées** | Format `5-3-8` | Temps burst séparés par `-` |
+| **Quantum** | Entiers positifs | Slice de temps RR |
+| **GUI** | Vista theme | Non-redimensionnable |
+
+## 📱 INTERFACE
+ 
+Nombres de processus : [ 3       ]
+Duree                : [ 5-3-8   ] 
+Quantum              : [ 2       ]
+       [ LANCER ]
+ 
+**✅** Validation temps réel (touches)
+**❌** Messages d'erreur rouge (Algerian 12)
+
+## 🚀 INSTALLATION RAPIDE
+
+ bash
+# 1️⃣ Cloner
+git clone https://github.com/OrtegaEditor/RoundRobinPython.git
+cd RoundRobin
+
+# 2️⃣ Lancer
+python page_accueil.py
+ 
+
+## ⚙️ DÉPENDANCES
+ 
+✅ 100% Standard Library Python
+✅ tkinter (inclus)
+✅ ttk (inclus)
+✅ globals (inclus)
+❌ AUCUNE installation pip requise !
+ 
+
+## 🎮 UTILISATION
+ 
+1. Entrez N (ex: 3)
+2. Durées: "5-3-8" (N valeurs séparées par -)
+3. Quantum: 2
+4. CLIQUEZ LANCER → Page simulation
+ 
+
+## ✅ VALIDATIONS INTÉGRÉES
+ 
+🔹 Chiffres SEULS (isdigit realtime)
+🔹 Durées = N-1 tirets exactement
+🔹 Tous champs obligatoires
+🔹 Erreurs affichées instantanément
+ 
+
+## 🧪 TESTS EXEMPLES
+ 
+✅ 3 | "5-3-8" | 2  → OK
+✅ 4 | "2-5-1-7" | 3 → OK  
+❌ 3 | "5-3" | 2    → "Durées invalides"
+❌ 3 | "abc" | 2   → Clavier bloqué
+ 
+
+## 📊 ARCHITECTURE
+ 
+page_accueil.py  → GUI + Validation
+globals.py       → Données simulation
+page_final.py    → Gantt + Stats
+app.py           → Point d'entrée
+ 
+
+## 🎨 DESIGN
+ 
+✅ Century Gothic (labels)
+✅ Algerian 12pt (erreurs)
+✅ Vista theme moderne
+✅ 500x300px fixe
+✅ Rouge erreur visible
+ 
+
+## 🏆 POINTS FORTS
+ 
+✅ Zéro dépendance externe
+✅ Validation clavier temps réel
+✅ Interface intuitive
+✅ Code modulaire (globals)
+✅ Style professionnel
+✅ Messages d'erreur clairs
+ 
+
+## 🔧 COMPATIBILITÉ
+ 
+✅ Windows/Linux/Mac
+✅ Python 3.8+
+✅ VSCode prêt (F5)
+✅ Portable (1 dossier)
+ 
+
+## 🚀 COMMANDES
+ bash
+python app.py              # Lancer simulateur
+python page_accueil.py     # Page d'accueil seule
+code .                     # Ouvrir VSCode
+ 
+
+## 📈 ÉVOLUTIONS PRévUES
+ 
+➡️ Visualisation Gantt
+➡️ Animation temps réel
+➡️ Export PDF/CSV
+➡️ Comparaison algos
+➡️ Thème sombre
+➡️ Sauvegarde projets
+ 
+
+## 👨‍💻 AUTEUR
+ 
+Marcelin Ortega FOSSO SOB
+Yaoundé, Cameroun 🇨🇲
+Février 2026
+Simulateur Algorithmique TP
+ 
+
+## 📄 LICENCE
+ 
+MIT - Usage académique libre
+Projet NSI/TSE Algorithmique
+ 
+
+---
+
+⭐ **Round Robin GUI** : **Validez → Simulez → Apprenez** ⭐
+ 
