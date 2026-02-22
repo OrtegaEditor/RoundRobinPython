@@ -59,13 +59,6 @@ python page_accueil.py
 🔹 Erreurs affichées instantanément
  
 
-## 🧪 TESTS EXEMPLES
- 
-✅ 3 | "5-3-8" | 2  → OK
-✅ 4 | "2-5-1-7" | 3 → OK  
-❌ 3 | "5-3" | 2    → "Durées invalides"
-❌ 3 | "abc" | 2   → Clavier bloqué
- 
 
 ## 📊 ARCHITECTURE
  
@@ -73,7 +66,9 @@ page_accueil.py  → GUI + Validation
 globals.py       → Données simulation
 page_final.py    → Gantt + Stats
 app.py           → Point d'entrée
- 
+core.py          → Logique Round Robin
+page_presentation.py → Page d'accueil statique
+readme            → Documentation complète
 
 ## 🎨 DESIGN
  
@@ -121,10 +116,10 @@ code .                     # Ouvrir VSCode
 
 ## 👨‍💻 AUTEUR
  
-Marcelin Ortega FOSSO SOB
-Yaoundé, Cameroun 🇨🇲
+Marcelin   FOSSO  
+ Cameroun 🇨🇲
 Février 2026
-Simulateur Algorithmique TP
+Simulateur Technique de systeme d\'exploitation TP
  
 
 ## 📄 LICENCE
