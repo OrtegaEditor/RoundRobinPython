@@ -33,7 +33,7 @@ class Process():
         return(f"{self.name}:Arrivee:{self.date_arrivee}:Duree:{self.duree}")
 
 #fonctions pour la page principales
-#creation de processus 
+#creation de processus  
 def create_process(l:list[str]):
     '''cree une file d'attente en fonction des informations d'entree'''
     duree = l[1].split('-')
@@ -45,14 +45,15 @@ def create_process(l:list[str]):
     return file_attente,quantum
 
 #ajout de processus
-def ajout_processus(d:str,t:int,file_attente,process_list = []):
-    '''ajoute des processus dans la file d'attente'''
+def ajout_processus(d: str, t: int, file_attente: list[Process], process_list: list[str] = None):
+    '''Ajoute des processus dans la file d'attente'''
+    if process_list is None:
+        process_list = []
     duree = d.split('-')
     for i in range(len(duree)):
-        p = Process(t,int(duree[i]))
+        p = Process(t, int(duree[i]))
         file_attente.append(p)
         process_list.append(p.name)
-
 
 
 
